@@ -1,4 +1,4 @@
-# Image Classification - Roboflow
+# Flower Classification - Roboflow
 
 Trained an Image Classification model on 26 images across 5 classes (Lotus, sunflower,hibiscus,jasmine,rose.) using Roboflow.
 
